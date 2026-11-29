@@ -5,7 +5,7 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 
 /// Where installed copies look: the newest release of the public repository
-const releaseBase = 'https://github.com/Asjad-Mehmood/auto-draft-app/releases/latest/download/';
+const releaseBase = 'https://github.com/Asjad-Mehmood/autodraft-realases-/releases/latest/download/';
 const manifestName = 'latest.json';
 const installerName = 'AutoDraft-Setup.exe';
 
