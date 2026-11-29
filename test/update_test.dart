@@ -30,7 +30,7 @@ void main() {
   });
 
   test('installed copies read from the public repository', () {
-    expect(releaseBase, 'https://github.com/Asjad-Mehmood/auto-draft-app/releases/latest/download/');
+    expect(releaseBase, 'https://github.com/Asjad-Mehmood/autodraft-realases-/releases/latest/download/');
     expect(installerName, 'AutoDraft-Setup.exe');
   });
 }
